@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    background-color: rgb(0, 113, 205);
+}
+.title {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    font-size: 40px;
+    font-family: bradley hand, cursive;
+}
+.line {
+    position: relative;
+    justify-self: center;
+    width: 4px;
+    height: 1000px;
+    background-color: rgb(0, 0, 0);
+}
+.container {
+    position: relative;
+    width: 600px;
+    height: 200px;
+    border-radius: 20px;
+    background-color: transparent;
+    padding: 60px;
+}
+.left{
+    right: 600px;
+}
+.right {
+    left: 4px;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-family: bradly hand, cursive;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 20px;
+
+}
+.left img {
+    position: relative;
+    display: flex;
+    justify-self: end;
+    align-self: center;
+    right: -86px;
+    bottom: -95px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.right img {
+    position: relative;
+    display: flex;
+    justify-self: start;
+    align-self: center;
+    left: -86px;
+    bottom: -95px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+ img:hover +.box {
+    background-color: rgb(160, 212, 255);
+    padding: 15px;
+    transition: 0.6s ease;
+    cursor: pointer;
+}
+
+
+
+
+
+
